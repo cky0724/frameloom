@@ -265,4 +265,4 @@ docker compose up -d --build
 - [扩展开发接口](packages/extScaffold/readme.md)
 - [MCP 连接与配置说明](packages/mcp/readme.md)
 
-本项目以 Toonflow-app 开源代码为基础修改，并保留相关许可证与必要归属；具体授权范围请以仓库中的许可证文件为准。
+FrameLoom 由 cky0724 主导开发并持续维护，专注于 AI 漫剧创作与制作。项目采用 MIT License，许可文本见 [LICENSE](LICENSE)。
