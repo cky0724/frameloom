@@ -1,0 +1,13 @@
+services:
+  toonflow:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:10888:10888"
+    volumes:
+      - toonflowData:/app/data
+
+volumes:
+  toonflowData:

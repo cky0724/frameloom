@@ -1,0 +1,7285 @@
+{
+  "updatedAt": "2026-11-10",
+  "markup": "1.2",
+  "currency": "CNY",
+  "sources": [
+    "https://www.aigasapi.com/api/pricing",
+    "https://www.aigasapi.com/docs",
+    "https://aicoming.top/api/v1/models?per_page=500&page=1",
+    "https://aicoming.top/console#docs",
+    "https://aicoming.top/docs-video.html"
+  ],
+  "providers": [
+    {
+      "id": "aigas",
+      "label": "AIGAS",
+      "service": "aigas",
+      "models": [
+        {
+          "id": "mj-imagine",
+          "label": "mj-imagine",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "mj-imagine",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 6,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 6,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.35",
+            "saleAmount": "0.42"
+          }
+        },
+        {
+          "id": "seedream-5.0",
+          "label": "seedream-5.0",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "seedream-5.0",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.38",
+            "saleAmount": "0.456"
+          }
+        },
+        {
+          "id": "gpt-image-2pro-4k",
+          "label": "gpt-image-2pro-4k",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2pro-4k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.18",
+            "saleAmount": "0.216"
+          }
+        },
+        {
+          "id": "gpt-image-2.6",
+          "label": "gpt-image-2.6",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.6",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 6,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 6,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.03",
+            "saleAmount": "0.036"
+          }
+        },
+        {
+          "id": "minimax-h3-官方版-768p::720p",
+          "label": "minimax-h3-官方版-768p · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "minimax-h3-官方版-768p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 0,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 2000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.12",
+            "saleAmount": "0.144"
+          }
+        },
+        {
+          "id": "wan3.0-480p-prime-官方版::480p",
+          "label": "wan3.0-480p-prime-官方版 · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "wan3.0-480p-prime-官方版",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:10",
+              "videoReference:5",
+              "audioReference:5"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 10,
+            "maxVideos": 5,
+            "maxAudios": 5,
+            "maxTotal": 20,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.28",
+            "saleAmount": "0.336"
+          }
+        },
+        {
+          "id": "nano-banana-pro",
+          "label": "nano-banana-pro",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "nano-banana-pro",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 7,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 7,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.15",
+            "saleAmount": "0.18"
+          }
+        },
+        {
+          "id": "wan3.0-1080p-prime-官方版::1080p",
+          "label": "wan3.0-1080p-prime-官方版 · 1080p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "wan3.0-1080p-prime-官方版",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:10",
+              "videoReference:5",
+              "audioReference:5"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 10,
+            "maxVideos": 5,
+            "maxAudios": 5,
+            "maxTotal": 20,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.72",
+            "saleAmount": "0.864"
+          }
+        },
+        {
+          "id": "gpt-image-2",
+          "label": "gpt-image-2",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 6,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 6,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          }
+        },
+        {
+          "id": "minimax-h3-768P",
+          "label": "minimax-h3-768P",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "minimax-h3-768P",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 0,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 2000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "default",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "default"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.95",
+            "saleAmount": "1.14"
+          }
+        },
+        {
+          "id": "gpt-image-2.6-sunburst",
+          "label": "gpt-image-2.6-sunburst",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.6-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 6,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 6,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.13",
+            "saleAmount": "0.156"
+          }
+        },
+        {
+          "id": "gpt-image-2.5",
+          "label": "gpt-image-2.5",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.5",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.025",
+            "saleAmount": "0.03"
+          }
+        },
+        {
+          "id": "minimax-h3-官方版-1080p",
+          "label": "minimax-h3-官方版-1080p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "minimax-h3-官方版-1080p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 0,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 2000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "default",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "default"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.15",
+            "saleAmount": "0.18"
+          }
+        },
+        {
+          "id": "gpt-image-2.5-sunburst",
+          "label": "gpt-image-2.5-sunburst",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.5-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.12",
+            "saleAmount": "0.144"
+          }
+        },
+        {
+          "id": "gpt-image-2.6-flare",
+          "label": "gpt-image-2.6-flare",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.6-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 6,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 6,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.12",
+            "saleAmount": "0.144"
+          }
+        },
+        {
+          "id": "wan3.0-720p-prime-官方版::720p",
+          "label": "wan3.0-720p-prime-官方版 · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "wan3.0-720p-prime-官方版",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:10",
+              "videoReference:5",
+              "audioReference:5"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 10,
+            "maxVideos": 5,
+            "maxAudios": 5,
+            "maxTotal": 20,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.42",
+            "saleAmount": "0.504"
+          }
+        },
+        {
+          "id": "gpt-image-2pro",
+          "label": "gpt-image-2pro",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2pro",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.095",
+            "saleAmount": "0.114"
+          }
+        },
+        {
+          "id": "gemini-3-pro-image-preview",
+          "label": "gemini-3-pro-image-preview",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gemini-3-pro-image-preview",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text"
+          ],
+          "limits": {
+            "maxImages": 0,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 0,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.12",
+            "saleAmount": "0.144"
+          },
+          "disabledReason": "当前目录未提供图片尺寸与参考图能力，暂不上架"
+        },
+        {
+          "id": "gemini-3.1-flash-image-preview",
+          "label": "gemini-3.1-flash-image-preview",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gemini-3.1-flash-image-preview",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text"
+          ],
+          "limits": {
+            "maxImages": 0,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 0,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.095",
+            "saleAmount": "0.114"
+          },
+          "disabledReason": "当前目录未提供图片尺寸与参考图能力，暂不上架"
+        },
+        {
+          "id": "gpt-image-2.5-flare",
+          "label": "gpt-image-2.5-flare",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "gpt-image-2.5-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 4,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 4,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.1",
+            "saleAmount": "0.12"
+          }
+        },
+        {
+          "id": "nano-banana-2",
+          "label": "nano-banana-2",
+          "type": "image",
+          "service": "aigas",
+          "apiModel": "nano-banana-2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "multiReference"
+          ],
+          "limits": {
+            "maxImages": 7,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 7,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 52428800,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "imageSizes": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.081",
+            "saleAmount": "0.0972"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aigasSd",
+      "label": "AIGAS Seedance",
+      "service": "aigas",
+      "models": [
+        {
+          "id": "sd-2.0-720P-官转版::720p",
+          "label": "sd-2.0-720P-官转版 · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-720P-官转版",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 0,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.95",
+            "saleAmount": "4.74"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-1080P::1080p",
+          "label": "sd-2.5-1080P · 1080p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-1080P",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.4",
+            "saleAmount": "1.68"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-官方版-480p::480p",
+          "label": "sd-2.5-官方版-480p · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-官方版-480p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.62",
+            "saleAmount": "0.744"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-官方版-720p::720p",
+          "label": "sd-2.0-官方版-720p · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-官方版-720p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "3:4",
+            "1:1",
+            "4:3",
+            "16:9",
+            "21:9"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.85",
+            "saleAmount": "1.02"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-官方版-720p::720p",
+          "label": "sd-2.5-官方版-720p · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-官方版-720p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.1",
+            "saleAmount": "1.32"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2-fast-480",
+          "label": "sd-2-fast-480",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2-fast-480",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "default",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "default"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "3:4",
+            "1:1",
+            "4:3",
+            "16:9",
+            "21:9"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-fast-官方版-480p::480p",
+          "label": "sd-2.0-fast-官方版-480p · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-fast-官方版-480p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 10000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "3:4",
+            "1:1",
+            "4:3",
+            "16:9",
+            "21:9"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.42",
+            "saleAmount": "0.504"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-720P::720p",
+          "label": "sd-2.5-720P · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-720P",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.75",
+            "saleAmount": "0.9"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-480P-限时特价::480p",
+          "label": "sd-2.5-480P-限时特价 · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-480P-限时特价",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.44",
+            "saleAmount": "0.528"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2-vip-720::720p",
+          "label": "sd-2-vip-720 · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2-vip-720",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.48",
+            "saleAmount": "0.576"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2-vip-480::480p",
+          "label": "sd-2-vip-480 · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2-vip-480",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.36",
+            "saleAmount": "0.432"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-720P-限时特价::720p",
+          "label": "sd-2.5-720P-限时特价 · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-720P-限时特价",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.72",
+            "saleAmount": "0.864"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-mini-官方版-480p::480p",
+          "label": "sd-2.0-mini-官方版-480p · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-mini-官方版-480p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.22",
+            "saleAmount": "0.264"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-官方版-480p::480p",
+          "label": "sd-2.0-官方版-480p · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-官方版-480p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.62",
+            "saleAmount": "0.744"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-fast-官方版-720p::720p",
+          "label": "sd-2.0-fast-官方版-720p · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-fast-官方版-720p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 10000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "3:4",
+            "1:1",
+            "4:3",
+            "16:9",
+            "21:9"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.72",
+            "saleAmount": "0.864"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-720-301010vip::720p",
+          "label": "sd-2.5-720-301010vip · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-720-301010vip",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "11.8",
+            "saleAmount": "14.16"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-720-301010vip::1080p",
+          "label": "sd-2.5-720-301010vip · 1080p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-720-301010vip",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "11.8",
+            "saleAmount": "14.16"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.5-480P::480p",
+          "label": "sd-2.5-480P · 480p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.5-480P",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.45",
+            "saleAmount": "0.54"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-720-900",
+          "label": "sd-2.0-720-900",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-720-900",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            [
+              "imageReference:9"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 9,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": true,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "default",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                15
+              ],
+              "resolution": [
+                "default"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "16:9"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "1.38",
+            "saleAmount": "1.656"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2-fast-720",
+          "label": "sd-2-fast-720",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2-fast-720",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ],
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 52428800,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "default",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "default"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "9:16",
+            "3:4",
+            "1:1",
+            "4:3",
+            "16:9",
+            "21:9"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.36",
+            "saleAmount": "0.432"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        },
+        {
+          "id": "sd-2.0-mini-官方版-720p::720p",
+          "label": "sd-2.0-mini-官方版-720p · 720p",
+          "type": "video",
+          "service": "aigas",
+          "apiModel": "sd-2.0-mini-官方版-720p",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 5000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "21:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.32",
+            "saleAmount": "0.384"
+          },
+          "disabledReason": "SD 专用密钥无 sd官渠 分组权限（HTTP 403）"
+        }
+      ]
+    },
+    {
+      "id": "aiComing",
+      "label": "AIComing",
+      "service": "aiComing",
+      "models": [
+        {
+          "id": "gpt-image-2.6::1k",
+          "label": "gpt-image-2.6 · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.04",
+            "saleAmount": "0.048"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.6::2k",
+          "label": "gpt-image-2.6 · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.04",
+            "saleAmount": "0.048"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.6::4k",
+          "label": "gpt-image-2.6 · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.05",
+            "saleAmount": "0.06"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.6-flare::1k",
+          "label": "gpt-image-2.6-flare · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-flare::2k",
+          "label": "gpt-image-2.6-flare · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-flare::4k",
+          "label": "gpt-image-2.6-flare · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-sunburst::1k",
+          "label": "gpt-image-2.6-sunburst · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-sunburst::2k",
+          "label": "gpt-image-2.6-sunburst · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-sunburst::4k",
+          "label": "gpt-image-2.6-sunburst · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false,
+          "disabledReason": "当前已无分辨率报价，旧档位价格失效，待确认线路报价"
+        },
+        {
+          "id": "gpt-image-2.6-1k::1k",
+          "label": "gpt-image-2.6-1k · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-1k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.05",
+            "saleAmount": "0.06"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.6-1k::2k",
+          "label": "gpt-image-2.6-1k · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-1k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.05",
+            "saleAmount": "0.06"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.6-1k::4k",
+          "label": "gpt-image-2.6-1k · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.6-1k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.05",
+            "saleAmount": "0.06"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare::1k",
+          "label": "gpt-image-2.5-flare · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare::2k",
+          "label": "gpt-image-2.5-flare · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare::4k",
+          "label": "gpt-image-2.5-flare · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst::1k",
+          "label": "gpt-image-2.5-sunburst · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst::2k",
+          "label": "gpt-image-2.5-sunburst · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst::4k",
+          "label": "gpt-image-2.5-sunburst · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare-enterprise::1k",
+          "label": "gpt-image-2.5-flare-enterprise · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.13",
+            "saleAmount": "0.156"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare-enterprise::2k",
+          "label": "gpt-image-2.5-flare-enterprise · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.16",
+            "saleAmount": "0.192"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-flare-enterprise::4k",
+          "label": "gpt-image-2.5-flare-enterprise · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-flare-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst-enterprise::1k",
+          "label": "gpt-image-2.5-sunburst-enterprise · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.15",
+            "saleAmount": "0.18"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst-enterprise::2k",
+          "label": "gpt-image-2.5-sunburst-enterprise · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-sunburst-enterprise::4k",
+          "label": "gpt-image-2.5-sunburst-enterprise · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-sunburst-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.25",
+            "saleAmount": "0.3"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2.5-1k::default",
+          "label": "gpt-image-2.5-1k · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2.5-1k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.04",
+            "saleAmount": "0.048"
+          },
+          "asyncImage": false
+        },
+        {
+          "id": "gpt-image-2-1k::default",
+          "label": "gpt-image-2-1k · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2-1k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.02",
+            "saleAmount": "0.024"
+          },
+          "asyncImage": false,
+          "disabledReason": "按张、按次与渠道报价不一致，待确认实际计费"
+        },
+        {
+          "id": "gpt-image-2-2k::2k",
+          "label": "gpt-image-2-2k · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2-2k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.1176",
+            "saleAmount": "0.14112"
+          },
+          "asyncImage": true
+        },
+        {
+          "id": "gpt-image-2-4k::4k",
+          "label": "gpt-image-2-4k · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gpt-image-2-4k",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.1764",
+            "saleAmount": "0.21168"
+          },
+          "asyncImage": true
+        },
+        {
+          "id": "imagen-4::default",
+          "label": "Imagen 4.0 · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "imagen-4",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text"
+          ],
+          "limits": {
+            "maxImages": 0,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 0,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": []
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.432",
+            "saleAmount": "0.5184"
+          },
+          "asyncImage": true
+        },
+        {
+          "id": "gemini-3.1-flash-image::default",
+          "label": "gemini-3.1-flash-image · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-3.1-flash-image",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.1",
+            "saleAmount": "0.12"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-3-pro-image::1k",
+          "label": "gemini-3-pro-image · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-3-pro-image",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.076",
+            "saleAmount": "0.0912"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-3-pro-image::2k",
+          "label": "gemini-3-pro-image · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-3-pro-image",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.076",
+            "saleAmount": "0.0912"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-3-pro-image::4k",
+          "label": "gemini-3-pro-image · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-3-pro-image",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.076",
+            "saleAmount": "0.0912"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-nano-banana-2.1::1k",
+          "label": "gemini-nano-banana-2.1 · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-nano-banana-2.1",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.07",
+            "saleAmount": "0.084"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-nano-banana-2.1::2k",
+          "label": "gemini-nano-banana-2.1 · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-nano-banana-2.1",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.07",
+            "saleAmount": "0.084"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "gemini-nano-banana-2.1::4k",
+          "label": "gemini-nano-banana-2.1 · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "gemini-nano-banana-2.1",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.07",
+            "saleAmount": "0.084"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-2.1-enterprise::default",
+          "label": "Nano-Banana-2.1-Enterprise · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2.1-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-2::1k",
+          "label": "Nano-Banana-2 · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.25",
+            "saleAmount": "0.3"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "nano-banana-2::2k",
+          "label": "Nano-Banana-2 · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.25",
+            "saleAmount": "0.3"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "nano-banana-2::4k",
+          "label": "Nano-Banana-2 · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.25",
+            "saleAmount": "0.3"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "nano-banana-2-lite::default",
+          "label": "Nano Banana 2 Lite · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2-lite",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.135",
+            "saleAmount": "0.162"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-2-enterprise::1k",
+          "label": "Nano-Banana-2-Enterprise · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-2-enterprise::2k",
+          "label": "Nano-Banana-2-Enterprise · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.26",
+            "saleAmount": "0.312"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-2-enterprise::4k",
+          "label": "Nano-Banana-2-Enterprise · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-2-enterprise",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.36",
+            "saleAmount": "0.432"
+          },
+          "asyncImage": false,
+          "imageSizeField": "image_size",
+          "disabledReason": "此别名的尺寸参数与参考图规格尚未明确，暂不上架"
+        },
+        {
+          "id": "nano-banana-pro::1k",
+          "label": "nano-banana-pro · 1k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-pro",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "1K",
+          "imageSizes": [
+            "1K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.35",
+            "saleAmount": "0.42"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "nano-banana-pro::2k",
+          "label": "nano-banana-pro · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-pro",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.35",
+            "saleAmount": "0.42"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "nano-banana-pro::4k",
+          "label": "nano-banana-pro · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "nano-banana-pro",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.35",
+            "saleAmount": "0.42"
+          },
+          "asyncImage": true,
+          "imageSizeField": "image_size"
+        },
+        {
+          "id": "minimax-h3::480p",
+          "label": "MiniMax-H3 · 480p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-h3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.1",
+            "saleAmount": "0.12"
+          },
+          "disabledReason": "2026-11-11 实际提交 480p、5 秒返回 HTTP 400，目录与真实接口不一致，待供应商确认"
+        },
+        {
+          "id": "minimax-h3::768p",
+          "label": "MiniMax-H3 · 768p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-h3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "768p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "768p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.2",
+            "saleAmount": "0.24"
+          },
+          "disabledReason": "2026-11-11 实际提交 480p、5 秒返回 HTTP 400，目录与真实接口不一致，待供应商确认"
+        },
+        {
+          "id": "minimax-h3::1080p",
+          "label": "MiniMax-H3 · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-h3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.3",
+            "saleAmount": "0.36"
+          },
+          "disabledReason": "2026-11-11 实际提交 480p、5 秒返回 HTTP 400，目录与真实接口不一致，待供应商确认"
+        },
+        {
+          "id": "minimax-h3::2k",
+          "label": "MiniMax-H3 · 2k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-h3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "2k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "2k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.4",
+            "saleAmount": "0.48"
+          },
+          "disabledReason": "2026-11-11 实际提交 480p、5 秒返回 HTTP 400，目录与真实接口不一致，待供应商确认"
+        },
+        {
+          "id": "minimax-h3::4k",
+          "label": "MiniMax-H3 · 4k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-h3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 12,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "4k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "4k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.5",
+            "saleAmount": "0.6"
+          },
+          "disabledReason": "2026-11-11 实际提交 480p、5 秒返回 HTTP 400，目录与真实接口不一致，待供应商确认"
+        },
+        {
+          "id": "minimax-hailuo-2.3::720p",
+          "label": "MiniMax-Hailuo-2.3 · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-hailuo-2.3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6,
+                10
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.39284",
+            "saleAmount": "0.471408"
+          }
+        },
+        {
+          "id": "minimax-hailuo-2.3::1080p",
+          "label": "MiniMax-Hailuo-2.3 · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-hailuo-2.3",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6,
+                10
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.5796",
+            "saleAmount": "0.69552"
+          }
+        },
+        {
+          "id": "minimax-hailuo-02::512p",
+          "label": "MiniMax-Hailuo-02 · 512p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-hailuo-02",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame"
+            ]
+          },
+          "resolution": "512p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6,
+                10
+              ],
+              "resolution": [
+                "512p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.08372",
+            "saleAmount": "0.100464"
+          },
+          "disabledReason": "2026-11-11 首帧图实测失败，上游未识别标准首帧参数，512p 必须有首帧，暂不上架"
+        },
+        {
+          "id": "minimax-hailuo-02::768p",
+          "label": "MiniMax-Hailuo-02 · 768p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-hailuo-02",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame"
+            ]
+          },
+          "resolution": "768p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6,
+                10
+              ],
+              "resolution": [
+                "768p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.322",
+            "saleAmount": "0.3864"
+          }
+        },
+        {
+          "id": "minimax-hailuo-02::1080p",
+          "label": "MiniMax-Hailuo-02 · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "minimax-hailuo-02",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6,
+                10
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.644",
+            "saleAmount": "0.7728"
+          }
+        },
+        {
+          "id": "doubao-seedance-2-5::480p",
+          "label": "Seedance-2.5 · 480p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-5",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.5",
+            "saleAmount": "0.6"
+          }
+        },
+        {
+          "id": "doubao-seedance-2-5::720p",
+          "label": "Seedance-2.5 · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-5",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.25",
+            "saleAmount": "1.5"
+          }
+        },
+        {
+          "id": "doubao-seedance-2-5::1080p",
+          "label": "Seedance-2.5 · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-5",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:30",
+              "videoReference:10",
+              "audioReference:10"
+            ]
+          ],
+          "limits": {
+            "maxImages": 30,
+            "maxVideos": 10,
+            "maxAudios": 10,
+            "maxTotal": 50,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "3.25",
+            "saleAmount": "3.9"
+          }
+        },
+        {
+          "id": "doubao-seedance-2.0::480p",
+          "label": "Seedance-2.0 · 480p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2.0",
+          "audio": "optional",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.42",
+            "saleAmount": "0.504"
+          }
+        },
+        {
+          "id": "doubao-seedance-2.0::720p",
+          "label": "Seedance-2.0 · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2.0",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.89",
+            "saleAmount": "1.068"
+          },
+          "audio": "optional"
+        },
+        {
+          "id": "doubao-seedance-2.0::1080p",
+          "label": "Seedance-2.0 · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2.0",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "2.23",
+            "saleAmount": "2.676"
+          },
+          "audio": "optional"
+        },
+        {
+          "id": "doubao-seedance-2-0-fast::480p",
+          "label": "Seedance-2-0-fast · 480p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-0-fast",
+          "audio": "optional",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.17",
+            "saleAmount": "0.204"
+          }
+        },
+        {
+          "id": "doubao-seedance-2-0-fast::720p",
+          "label": "Seedance-2-0-fast · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-0-fast",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.36",
+            "saleAmount": "0.432"
+          },
+          "audio": "optional"
+        },
+        {
+          "id": "doubao-seedance-2-0-mini::480p",
+          "label": "Seedance-2-0-mini · 480p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-0-mini",
+          "audio": "optional",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "480p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "480p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.09",
+            "saleAmount": "0.108"
+          }
+        },
+        {
+          "id": "doubao-seedance-2-0-mini::720p",
+          "label": "Seedance-2-0-mini · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "doubao-seedance-2-0-mini",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:9",
+              "videoReference:3",
+              "audioReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 9,
+            "maxVideos": 3,
+            "maxAudios": 3,
+            "maxTotal": 15,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": true,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.18",
+            "saleAmount": "0.216"
+          },
+          "audio": "optional"
+        },
+        {
+          "id": "midjourney-imagine-v8.2::default",
+          "label": "Midjourney Imagine V8.2 · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "midjourney-imagine-v8.2",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.39",
+            "saleAmount": "0.468"
+          },
+          "asyncImage": true,
+          "imageReferenceField": "image_urls"
+        },
+        {
+          "id": "midjourney-imagine-v8.2-fast::default",
+          "label": "Midjourney Imagine V8.2 Fast · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "midjourney-imagine-v8.2-fast",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.48",
+            "saleAmount": "0.576"
+          },
+          "asyncImage": true,
+          "imageReferenceField": "image_urls"
+        },
+        {
+          "id": "midjourney-imagine-v8.2-turbo::default",
+          "label": "Midjourney Imagine V8.2 Turbo · default",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "midjourney-imagine-v8.2-turbo",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "default",
+          "imageSizes": [
+            "default"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.86",
+            "saleAmount": "1.032"
+          },
+          "asyncImage": true,
+          "imageReferenceField": "image_urls"
+        },
+        {
+          "id": "kling-3.0-turbo::720p",
+          "label": "kling-3.0-turbo · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "kling-3.0-turbo",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 2,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 2,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "0.92092",
+            "saleAmount": "1.105104"
+          }
+        },
+        {
+          "id": "kling-3.0-turbo::1080p",
+          "label": "kling-3.0-turbo · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "kling-3.0-turbo",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 2,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 2,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.15276",
+            "saleAmount": "1.383312"
+          }
+        },
+        {
+          "id": "kling-v3-omni::720p",
+          "label": "kling-v3-omni · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "kling-v3-omni",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 2,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 2,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.08192",
+            "saleAmount": "1.298304"
+          }
+        },
+        {
+          "id": "kling-v3-omni::1080p",
+          "label": "kling-v3-omni · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "kling-v3-omni",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 2,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 2,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "1.08192",
+            "saleAmount": "1.298304"
+          }
+        },
+        {
+          "id": "kling-v3-omni::4k",
+          "label": "kling-v3-omni · 4k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "kling-v3-omni",
+          "profile": "video",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            "startEndRequired"
+          ],
+          "limits": {
+            "maxImages": 2,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 2,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "first_frame",
+              "first_last_frame"
+            ]
+          },
+          "resolution": "4k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "resolution": [
+                "4k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perSecond",
+            "costAmount": "3.449908",
+            "saleAmount": "4.13989"
+          }
+        },
+        {
+          "id": "doubao-seedream-5-0-lite::2k",
+          "label": "doubao-seedream-5-0-lite · 2k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "doubao-seedream-5-0-lite",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "2K",
+          "imageSizes": [
+            "2K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2254",
+            "saleAmount": "0.27048"
+          },
+          "asyncImage": true,
+          "disabledReason": "该线路的尺寸与参考图参数尚未确认，暂不上架"
+        },
+        {
+          "id": "doubao-seedream-5-0-lite::3k",
+          "label": "doubao-seedream-5-0-lite · 3k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "doubao-seedream-5-0-lite",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "3K",
+          "imageSizes": [
+            "3K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2254",
+            "saleAmount": "0.27048"
+          },
+          "asyncImage": true,
+          "disabledReason": "该线路的尺寸与参考图参数尚未确认，暂不上架"
+        },
+        {
+          "id": "doubao-seedream-5-0-lite::4k",
+          "label": "doubao-seedream-5-0-lite · 4k",
+          "type": "image",
+          "service": "aiComing",
+          "apiModel": "doubao-seedream-5-0-lite",
+          "profile": "image",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage"
+          ],
+          "limits": {
+            "maxImages": 1,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 1,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "size": "4K",
+          "imageSizes": [
+            "4K"
+          ],
+          "imageRatios": [
+            "1:1",
+            "16:9",
+            "9:16"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "0.2254",
+            "saleAmount": "0.27048"
+          },
+          "asyncImage": true,
+          "disabledReason": "该线路的尺寸与参考图参数尚未确认，暂不上架"
+        },
+        {
+          "id": "omni-flash-ext-4k-10s::4k",
+          "label": "Omni-Flash-Ext-4K-10s · 4k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-4k-10s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "4k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                10
+              ],
+              "resolution": [
+                "4k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "7.3",
+            "saleAmount": "8.76"
+          }
+        },
+        {
+          "id": "omni-flash-ext-720p-10s::720p",
+          "label": "Omni-Flash-Ext-720P-10s · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-720p-10s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                10
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.8",
+            "saleAmount": "4.56"
+          }
+        },
+        {
+          "id": "omni-flash-ext-1080p-10s::1080p",
+          "label": "Omni-Flash-Ext-1080P-10s · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-1080p-10s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                10
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.8",
+            "saleAmount": "4.56"
+          }
+        },
+        {
+          "id": "omni-flash-ext-4k-8s::4k",
+          "label": "Omni-Flash-Ext-4K-8s · 4k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-4k-8s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "4k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                8
+              ],
+              "resolution": [
+                "4k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "6.95",
+            "saleAmount": "8.34"
+          }
+        },
+        {
+          "id": "omni-flash-ext-720p-8s::720p",
+          "label": "Omni-Flash-Ext-720P-8s · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-720p-8s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                8
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.45",
+            "saleAmount": "4.14"
+          }
+        },
+        {
+          "id": "omni-flash-ext-1080p-8s::1080p",
+          "label": "Omni-Flash-Ext-1080P-8s · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-1080p-8s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                8
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.45",
+            "saleAmount": "4.14"
+          }
+        },
+        {
+          "id": "omni-flash-ext-4k-6s::4k",
+          "label": "Omni-Flash-Ext-4K-6s · 4k",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-4k-6s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "4k",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6
+              ],
+              "resolution": [
+                "4k"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "6.6",
+            "saleAmount": "7.92"
+          }
+        },
+        {
+          "id": "omni-flash-ext-720p-6s::720p",
+          "label": "Omni-Flash-Ext-720P-6s · 720p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-720p-6s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "720p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6
+              ],
+              "resolution": [
+                "720p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.1",
+            "saleAmount": "3.72"
+          }
+        },
+        {
+          "id": "omni-flash-ext-1080p-6s::1080p",
+          "label": "Omni-Flash-Ext-1080P-6s · 1080p",
+          "type": "video",
+          "service": "aiComing",
+          "apiModel": "omni-flash-ext-1080p-6s",
+          "profile": "fixedVideo",
+          "requiresPublicReferences": true,
+          "mode": [
+            "text",
+            "singleImage",
+            [
+              "imageReference:3"
+            ]
+          ],
+          "limits": {
+            "maxImages": 3,
+            "maxVideos": 0,
+            "maxAudios": 0,
+            "maxTotal": 3,
+            "promptMaxLength": 15000,
+            "imageMaxBytes": 31457280,
+            "videoMaxBytes": 104857600,
+            "audioMaxBytes": 15728640,
+            "imagesRequired": false,
+            "audioRequiresVisual": false,
+            "referenceModes": [
+              "multi_reference",
+              "first_frame"
+            ]
+          },
+          "resolution": "1080p",
+          "durationResolutionMap": [
+            {
+              "duration": [
+                6
+              ],
+              "resolution": [
+                "1080p"
+              ]
+            }
+          ],
+          "imageRatios": [
+            "16:9",
+            "9:16",
+            "1:1"
+          ],
+          "pricing": {
+            "mode": "perRequest",
+            "costAmount": "3.1",
+            "saleAmount": "3.72"
+          }
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "provider": "aigasSd",
+      "model": "doubao-seedance-2-0-mini-260615",
+      "reason": "缺少可确认的按秒或按次价格，不能作为免费模型启用"
+    },
+    {
+      "provider": "aigasSd",
+      "model": "doubao-seedance-2-0-fast-260128",
+      "reason": "缺少可确认的按秒或按次价格，不能作为免费模型启用"
+    },
+    {
+      "provider": "aigasSd",
+      "model": "doubao-seedance-2-5-260628",
+      "reason": "缺少可确认的按秒或按次价格，不能作为免费模型启用"
+    },
+    {
+      "provider": "aigasSd",
+      "model": "doubao-seedance-2-0-260128",
+      "reason": "缺少可确认的按秒或按次价格，不能作为免费模型启用"
+    },
+    {
+      "provider": "aiComing",
+      "model": "gpt-image-2.5",
+      "reason": "当前密钥的实时模型列表未授权或目录未启用"
+    },
+    {
+      "provider": "aiComing",
+      "model": "gpt-image-2.5-flare-adobe",
+      "reason": "当前密钥的实时模型列表未授权或目录未启用"
+    },
+    {
+      "provider": "aiComing",
+      "model": "gpt-image-2.5-sunburst-adobe",
+      "reason": "当前密钥的实时模型列表未授权或目录未启用"
+    },
+    {
+      "provider": "aiComing",
+      "model": "sora-2",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "sora-2-pro",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "veo3.1-fast",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "gemini-omni-flash-preview",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "grok-imagine-1.5-video",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "viduq4-preview",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "viduq3",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "viduq3-ad",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "viduq3-pro",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "viduq3-turbo",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "kling-v3-motion-control",
+      "reason": "参考视频时长和额外计费规则尚未核实"
+    },
+    {
+      "provider": "aiComing",
+      "model": "kling-v2-6",
+      "reason": "all 价格档缺少确定的分辨率映射"
+    },
+    {
+      "provider": "aiComing",
+      "model": "kling-video-o1",
+      "reason": "all 价格档缺少确定的分辨率映射"
+    },
+    {
+      "provider": "aiComing",
+      "model": "wan3.0-video",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "wan2.7",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "wan2.6",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "pixverse-v6",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "happyhorse-1.0",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext-4k-4s",
+      "reason": "固定4秒型号不符合平台最短5秒策略"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext-1080p-4s",
+      "reason": "固定4秒型号不符合平台最短5秒策略"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext-ref-video-4k",
+      "reason": "参考视频时长和额外计费规则尚未核实"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext-ref-video-720p",
+      "reason": "参考视频时长和额外计费规则尚未核实"
+    },
+    {
+      "provider": "aiComing",
+      "model": "omni-flash-ext-ref-video-1080p",
+      "reason": "参考视频时长和额外计费规则尚未核实"
+    },
+    {
+      "provider": "aiComing",
+      "model": "skyreels-v4-fast",
+      "reason": "型号最大时长或固定规格尚未在当前资料中明确，待供应商确认"
+    }
+  ]
+}

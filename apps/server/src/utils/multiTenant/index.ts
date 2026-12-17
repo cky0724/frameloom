@@ -1,0 +1,331 @@
+import { dirname } from "node:path";
+import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
+import { createTransport } from "nodemailer";
+import { z } from "zod";
+import { readFile } from "@toonflow/file";
+import type { Application, Request, Response } from "express";
+import { createMultiTenant } from "@toonflow/multi-tenant-auth";
+import type { AuthIdentity, ListUserOptions } from "@toonflow/multi-tenant-auth";
+import { createSourceMapping } from "@toonflow/multi-tenant-source-mapping";
+import type { SourceMapping } from "@toonflow/multi-tenant-source-mapping/config";
+import conf from "@/utils/conf";
+import { assertAppRequest } from "@/utils/mcp/control";
+import { isMobileLinkRequest } from "@/utils/mobileLink";
+import { changeMultiTenantEnabled } from "./runtime";
+import { isEnabled } from "./mode";
+
+export { startMultiTenantRuntime, stopMultiTenantRuntime } from "./runtime";
+export { creationPort, isEnabled } from "./mode";
+export { requestIdentity } from "./runtime";
+export { currentIdentity } from "./context";
+export { createRecharge, rechargeStatus, reconcileRecharge, confirmRecharge } from "./recharge";
+export { modelGateway, requireDirectModelAccess } from "./gateway";
+export { userSettings } from "./settings";
+export { getModelRouting, getAvailableModels, saveModelRouting, getModelProviders, saveModelProviders, inspectModelProvider, getUserBilling, getUserCharge, creditUserBalance, releaseUserReservation, readOwnBalance } from "./management";
+
+const control = createMultiTenant(dirname(conf.path));
+const sourceMapping = createSourceMapping(dirname(conf.path));
+let setupQueue = Promise.resolve();
+const hostClients = new WeakMap<Application, { secretHash: string; token: string }>();
+const emailCodeIpLimits = new Map<string, { startedAt: number; count: number }>();
+
+function digest(value: string) { return createHash("sha256").update(value).digest("hex"); }
+function sameSecret(value: string, hash: string) {
+  const actual = Buffer.from(digest(value), "hex");
+  const expected = Buffer.from(hash, "hex");
+  return actual.length === expected.length && timingSafeEqual(actual, expected);
+}
+function limitEmailCodeIp(ip: string, now: number) {
+  const current = emailCodeIpLimits.get(ip);
+  if (current && now - current.startedAt < 60 * 60 * 1000 && current.count >= 100) {
+    throw Object.assign(new Error("验证码请求过于频繁，请稍后再试"), { status: 429 });
+  }
+  const next = current && now - current.startedAt < 60 * 60 * 1000
+    ? { startedAt: current.startedAt, count: current.count + 1 }
+    : { startedAt: now, count: 1 };
+  emailCodeIpLimits.delete(ip);
+  emailCodeIpLimits.set(ip, next);
+  if (emailCodeIpLimits.size > 8192) emailCodeIpLimits.delete(emailCodeIpLimits.keys().next().value!);
+}
+function cookie(req: Request, name: string) {
+  const values = (req.get("cookie") ?? "").split(";").map(value => value.trim()).filter(value => value.startsWith(`${name}=`));
+  return values.length === 1 ? values[0]!.slice(name.length + 1) : "";
+}
+function cookieOptions(req: Request, path: string) {
+  return { httpOnly: true, sameSite: "strict" as const, secure: req.secure || (req.get("origin") ?? req.get("referer"))?.startsWith("https://") === true, path };
+}
+function assertUserRequest(req: Request) {
+  if (!isEnabled()) throw Object.assign(new Error("多租户尚未开启"), { status: 403 });
+  if (!req.res?.locals.multiTenantWeb) return assertAppRequest(req);
+  let source: URL | undefined;
+  try { source = new URL(req.get("origin") ?? req.get("referer") ?? ""); } catch { /* 来源无效时统一拒绝。 */ }
+  if (!source || !["http:", "https:"].includes(source.protocol) || source.host !== req.get("host") || req.get("x-toonflow-workspace") !== "1") {
+    throw Object.assign(new Error("只允许创作平台页面访问账号接口"), { status: 403 });
+  }
+}
+function assertControlRequest(req: Request) {
+  if (req.res?.locals.multiTenantWeb) throw Object.assign(new Error("创作入口不能访问主机管理接口"), { status: 403 });
+  assertAppRequest(req);
+}
+
+async function accessControl<T>(operation: () => Promise<T>) {
+  try { return await operation(); }
+  catch (cause) {
+    if (cause instanceof z.ZodError) throw cause;
+    const failure = (cause && typeof cause === "object" ? cause : {}) as { status?: number; code?: unknown; cause?: { code?: unknown } };
+    if (failure.status && failure.status >= 400 && failure.status <= 599) throw cause;
+    const code = failure.cause?.code ?? failure.code;
+    // ORM 异常可能携带 SQL 参数或连接凭据；只保留诊断码，不向响应及统一错误日志传递原异常。
+    throw Object.assign(new Error("多租户数据源访问失败，请检查配置与数据库状态"), {
+      status: 503, ...(typeof code === "string" && /^[a-zA-Z0-9_]{1,64}$/.test(code) ? { code } : {}),
+    });
+  }
+}
+
+export function canSetup(req: Request) {
+  return !req.res?.locals.multiTenantWeb && !isMobileLinkRequest(req)
+    && req.get("x-toonflow-local-client") !== "0"
+    && !req.get("forwarded") && !req.get("x-forwarded-for") && !req.get("x-real-ip")
+    && ["127.0.0.1", "::1", "::ffff:127.0.0.1"].includes(req.socket.remoteAddress ?? "")
+    && ["localhost", "127.0.0.1", "[::1]"].includes(req.hostname);
+}
+
+export function registerHostClient(app: Application, secret: string) {
+  if (secret.length < 32 || secret.length > 256) throw new Error("主机身份凭据无效");
+  hostClients.set(app, { secretHash: digest(secret), token: randomBytes(32).toString("hex") });
+}
+
+export function authenticateHost(req: Request) {
+  const host = hostClients.get(req.app);
+  const token = cookie(req, "toonflowHostSession");
+  return !!host && canSetup(req) && /^[a-f0-9]{64}$/.test(token) && sameSecret(token, digest(host.token));
+}
+
+export function hostSession(req: Request, res: Response) {
+  assertControlRequest(req);
+  const host = hostClients.get(req.app);
+  const secret = req.get("x-toonflow-host-token") ?? "";
+  if (!host || !canSetup(req) || secret.length < 32 || secret.length > 256 || !sameSecret(secret, host.secretHash)) {
+    throw Object.assign(new Error("主机身份验证失败"), { status: 403 });
+  }
+  res.cookie("toonflowHostSession", host.token, cookieOptions(req, "/"));
+  return { authenticated: true };
+}
+
+export async function status(req: Request) {
+  assertControlRequest(req);
+  return { configured: await accessControl(() => control.isConfigured()), enabled: isEnabled(), canSetup: canSetup(req) };
+}
+
+export function setup(req: Request, userName: string, password: string, enabled: boolean) {
+  assertControlRequest(req);
+  if (!canSetup(req)) throw Object.assign(new Error("请在宿主本机页面首次设置超级管理员账号和密码"), { status: 403 });
+  const saving = setupQueue.then(async () => {
+    await accessControl(() => control.setup(userName, password));
+    await changeMultiTenantEnabled(req.app, enabled, () => conf.set("settings.multiTenantEnabled", enabled), req.res);
+    return { configured: true, enabled: isEnabled() };
+  });
+  setupQueue = saving.then(() => {}, () => {});
+  return saving;
+}
+
+export async function login(req: Request, res: Response, userName: string, password: string) {
+  assertControlRequest(req);
+  const token = await accessControl(() => control.login(userName, password));
+  res.cookie("toonflowAdminSession", token, cookieOptions(req, "/api/multiTenant"));
+  return { token, enabled: isEnabled() };
+}
+
+export async function authorize(req: Request) {
+  if (req.res?.locals.multiTenantWeb) {
+    assertUserRequest(req);
+    const user = await authenticateWeb(req);
+    if (!user) throw Object.assign(new Error("请先登录创作平台"), { status: 401 });
+    if (user.role !== "admin") throw Object.assign(new Error("当前账号尚未开放此功能"), { status: 403 });
+    return;
+  }
+  assertControlRequest(req);
+  if (authenticateHost(req)) return;
+  const value = req.get("authorization") ?? "";
+  await accessControl(() => control.authorize(value.startsWith("Bearer ") ? value.slice(7) : cookie(req, "toonflowAdminSession")));
+}
+
+export async function logout(req: Request, res: Response) {
+  assertControlRequest(req);
+  const value = req.get("authorization") ?? "";
+  await accessControl(() => control.logout(value.startsWith("Bearer ") ? value.slice(7) : cookie(req, "toonflowAdminSession")));
+  const host = hostClients.get(req.app);
+  if (authenticateHost(req) && host) host.token = randomBytes(32).toString("hex");
+  res.clearCookie("toonflowAdminSession", cookieOptions(req, "/api/multiTenant"));
+  res.clearCookie("toonflowHostSession", cookieOptions(req, "/"));
+  return { enabled: isEnabled() };
+}
+
+export async function authenticateWeb(req: Request): Promise<AuthIdentity | null> {
+  if (!isEnabled()) return null;
+  return accessControl(() => control.authenticateWeb(cookie(req, "toonflowWebSession")));
+}
+
+export async function userSession(req: Request) {
+  const publicWeb = req.res?.locals.multiTenantWeb === true;
+  if (publicWeb) assertUserRequest(req);
+  else assertControlRequest(req);
+  const host = !publicWeb && authenticateHost(req);
+  let user: AuthIdentity | null = null;
+  if (publicWeb) user = await authenticateWeb(req);
+  else if (host) user = await accessControl(() => control.getAdminIdentity());
+  else {
+    try {
+      await authorize(req);
+      user = await accessControl(() => control.getAdminIdentity());
+    } catch (error) {
+      if ((error as { status?: number }).status !== 401) throw error;
+    }
+  }
+  return { user, publicWeb, enabled: isEnabled(), host, registrationEnabled: await accessControl(() => control.getRegistrationEnabled()) };
+}
+
+export async function issueUserEmailCode(req: Request, email: string, purpose: "register" | "bind" | "reset") {
+  assertUserRequest(req);
+  let bindUserId: string | undefined;
+  if (purpose === "bind") {
+    const session = await userSession(req);
+    if (!session.user || session.user.role !== "user") throw Object.assign(new Error("请先登录普通账号"), { status: 401 });
+    bindUserId = session.user.id;
+  }
+  limitEmailCodeIp(req.socket.remoteAddress ?? "unknown", Date.now());
+  const host = process.env.TOONFLOW_SMTP_HOST?.trim();
+  const port = Number(process.env.TOONFLOW_SMTP_PORT ?? "587");
+  const user = process.env.TOONFLOW_SMTP_USER;
+  const passwordFile = process.env.TOONFLOW_SMTP_PASSWORD_FILE;
+  const password = passwordFile
+    ? await readFile(passwordFile, "utf8").then(value => value.replace(/\r?\n$/, ""), () => undefined)
+    : process.env.TOONFLOW_SMTP_PASSWORD;
+  const from = process.env.TOONFLOW_SMTP_FROM?.trim();
+  if (!host || !Number.isInteger(port) || port < 1 || port > 65535 || !user || !password || !from) {
+    throw Object.assign(new Error("邮件服务尚未配置，当前无法发送验证码"), { status: 503 });
+  }
+  const result = await accessControl(() => control.issueEmailCode(email, purpose, bindUserId));
+  if (!result) return { sent: true };
+  const secure = process.env.TOONFLOW_SMTP_SECURE === "true" || port === 465;
+  const transporter = createTransport({
+    host, port, secure, requireTLS: !secure, tls: { minVersion: "TLSv1.2", rejectUnauthorized: true },
+    auth: { user, pass: password }, connectionTimeout: 10000, greetingTimeout: 10000, socketTimeout: 15000,
+  });
+  try {
+    await transporter.sendMail({ from: { name: "FrameLoom", address: from }, to: result.email, subject: "FrameLoom 邮箱验证码",
+      text: `你的验证码是 ${result.code}，10 分钟内有效。如非本人操作，请忽略此邮件。` });
+  } catch {
+    throw Object.assign(new Error("验证码邮件发送失败，请检查邮件服务配置后重试"), { status: 502 });
+  } finally {
+    transporter.close();
+  }
+  return { sent: true };
+}
+
+export async function registerUser(req: Request, res: Response, email: string, password: string, code: string) {
+  assertUserRequest(req);
+  const result = await accessControl(() => control.completeRegistration(email, password, code));
+  res.cookie("toonflowWebSession", result.token, { ...cookieOptions(req, "/"), maxAge: 8 * 60 * 60 * 1000 });
+  return { user: result.user };
+}
+
+export async function bindUserEmail(req: Request, email: string, code: string) {
+  assertUserRequest(req);
+  const session = await userSession(req);
+  if (!session.user || session.user.role !== "user") throw Object.assign(new Error("请先登录普通账号"), { status: 401 });
+  return accessControl(() => control.bindUserEmail(session.user!.id, email, code));
+}
+
+export async function resetUserPasswordByEmail(req: Request, email: string, password: string, code: string) {
+  assertUserRequest(req);
+  return accessControl(() => control.resetPassword(email, password, code));
+}
+
+export async function loginUser(req: Request, res: Response, userName: string, password: string) {
+  assertUserRequest(req);
+  const result = await accessControl(() => control.loginWeb(userName, password));
+  res.cookie("toonflowWebSession", result.token, { ...cookieOptions(req, "/"), maxAge: 8 * 60 * 60 * 1000 });
+  return { user: result.user };
+}
+
+export async function loginHostWeb(req: Request, res: Response) {
+  assertUserRequest(req);
+  const host = hostClients.get(req.app);
+  const secret = req.get("x-toonflow-host-token") ?? "";
+  if (!req.res?.locals.multiTenantWeb || !host || secret.length < 32 || secret.length > 256 || !sameSecret(secret, host.secretHash)) {
+    throw Object.assign(new Error("主机身份验证失败"), { status: 403 });
+  }
+  const result = await accessControl(() => control.loginHostWeb());
+  res.cookie("toonflowWebSession", result.token, { ...cookieOptions(req, "/"), maxAge: 8 * 60 * 60 * 1000 });
+  return { user: result.user };
+}
+
+export async function logoutUser(req: Request, res: Response) {
+  assertUserRequest(req);
+  await accessControl(() => control.logoutWeb(cookie(req, "toonflowWebSession")));
+  res.clearCookie("toonflowWebSession", cookieOptions(req, "/"));
+  return { user: null };
+}
+
+export async function readUserSettings(userId: string) {
+  return accessControl(() => control.readUserSettings(userId));
+}
+
+export async function writeUserSettings(userId: string, settings: Record<string, unknown>, expectedRevision: number) {
+  return accessControl(() => control.writeUserSettings(userId, settings, expectedRevision));
+}
+
+export async function listUsers(req: Request, query: ListUserOptions) {
+  await authorize(req);
+  return accessControl(() => control.listUsers(query));
+}
+
+export async function createUser(req: Request, email: string, password: string) {
+  await authorize(req);
+  return accessControl(() => control.createUser(email, password));
+}
+
+export async function setUserDisabled(req: Request, id: string, disabled: boolean) {
+  await authorize(req);
+  return accessControl(() => control.setUserDisabled(id, disabled));
+}
+
+export async function resetUserPassword(req: Request, id: string, password: string) {
+  await authorize(req);
+  return accessControl(() => control.resetUserPassword(id, password));
+}
+
+export async function state(req: Request) {
+  await authorize(req);
+  const value = conf.get("settings", {}).ui;
+  const ui = value && typeof value === "object" && !Array.isArray(value) ? value as Record<string, unknown> : {};
+  return {
+    enabled: isEnabled(),
+    registrationEnabled: await accessControl(() => control.getRegistrationEnabled()),
+    user: await accessControl(() => control.getAdminIdentity()),
+    ui: Object.fromEntries(["theme", "language", "primaryColor", "fontScale", "radius"]
+      .filter(key => Object.hasOwn(ui, key)).map(key => [key, ui[key]])),
+  };
+}
+
+export async function setEnabled(req: Request, enabled: boolean) {
+  await authorize(req);
+  await changeMultiTenantEnabled(req.app, enabled, () => conf.set("settings.multiTenantEnabled", enabled), req.res);
+  return { enabled: isEnabled() };
+}
+
+export async function setRegistrationEnabled(req: Request, registrationEnabled: boolean) {
+  await authorize(req);
+  return { registrationEnabled: await accessControl(() => control.setRegistrationEnabled(registrationEnabled)) };
+}
+
+export async function readSourceMapping(req: Request) {
+  await authorize(req);
+  return accessControl(() => sourceMapping.read());
+}
+
+export async function saveSourceMapping(req: Request, mappings: SourceMapping, expectedRevision: number) {
+  await authorize(req);
+  return accessControl(() => sourceMapping.save(mappings, expectedRevision));
+}
